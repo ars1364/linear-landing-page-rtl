@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "title": "Linear App - Landing Page Clone",
+    "description": "Plan and build your product with Linear"
+  },
+  "header": {
+    "features": "Features",
+    "method": "Method",
+    "customers": "Customers",
+    "changelog": "Changelog",
+    "pricing": "Pricing",
+    "company": "Company",
+    "contact": "Contact",
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "hero": {
+    "headingDesktop": "Linear is a purpose-built tool for planning and building products",
+    "headingMobile": "Plan and build your product",
+    "subheadingDesktop": "Meet the system for modern software development. Streamline issues, projects, and product roadmaps.",
+    "subheadingMobile": "Linear is a purpose-built tool for modern product development. Streamline issues, projects, and product roadmaps.",
+    "startBuilding": "Start building",
+    "introducingInitiatives": "Introducing Initiatives"
+  },
+  "customers": {
+    "headingDesktop": "Powering the world's best product teams.",
+    "subheadingDesktop": "From next-gen startups to established enterprises.",
+    "headingMobile": "Powering the world's best product teams. From next-gen startups to established enterprises.",
+    "meetCustomers": "Meet our Customers"
+  },
+  "modernProductTeams": {
+    "heading": "Made for modern product teams",
+    "description": "Linear is shaped by the practices and principles that distinguish world-class product teams from the rest: relentless focus, fast execution, and a commitment to the quality of craft.",
+    "card1Title": "Purpose-built for product development",
+    "card2Title": "Designed to move fast",
+    "card3Title": "Crafted to perfection"
+  },
+  "issueTracking": {
+    "badge": "Task tracking and sprint planning",
+    "heading": "Issue tracking you'll enjoy using",
+    "highlightText": "Optimized for speed and efficiency.",
+    "description": "Create tasks in seconds, discuss issues in context, and breeze through your work in views tailored to you and your team.",
+    "cycleTitle": "Build momentum with Cycles",
+    "cycleDescription": "Create healthy routines and focus your team on what work should happen next.",
+    "triageTitle": "Manage incoming work with Triage",
+    "triageDescription": "Review and assign incoming bug reports, feature requests, and other unplanned work.",
+    "features": {
+      "workflows": {
+        "title": "Tailored workflows",
+        "description": "Track progress across custom issue flows for your team."
+      },
+      "views": {
+        "title": "Custom views",
+        "description": "Switch between list and board. Group issues with swimlanes."
+      },
+      "filters": {
+        "title": "Filters",
+        "description": "Refine issue lists down to what's most relevant to you."
+      },
+      "slas": {
+        "title": "SLAs",
+        "description": "Automatically apply deadlines to time-sensitive tasks."
+      }
+    },
+    "cycle55": "Cycle 55",
+    "scope": "Scope",
+    "started": "Started",
+    "completed": "Completed",
+    "triage": "Triage",
+    "accept": "Accept",
+    "markDuplicate": "Mark as duplicate",
+    "decline": "Decline",
+    "userCard1": "Users report unexpected rate limiting",
+    "userCard2": "RangeError: Index 0 out of range",
+    "userCard3": "Pressing \"Enter\" quickly when logging in via email generates multiple emails"
+  },
+  "longTermPlanning": {
+    "badge": "Project and long-term planning",
+    "heading": "Set the product direction",
+    "highlightText": "Align your team around a unified product timeline.",
+    "description": "Plan, manage, and track all product initiatives with Linear's visual planning tools.",
+    "projectTitle": "Manage projects end-to-end",
+    "projectDescription": "Consolidate specs, milestones, tasks, and other documentation in one centralized location.",
+    "updatesTitle": "Project updates",
+    "updatesDescription": "Communicate progress and project health with built-in project updates.",
+    "features": {
+      "initiatives": {
+        "title": "Initiatives",
+        "description": "Coordinate strategic product efforts."
+      },
+      "crossTeam": {
+        "title": "Cross-team projects",
+        "description": "Collaborate across teams and departments."
+      },
+      "milestones": {
+        "title": "Milestones",
+        "description": "Break projects down into concrete phases."
+      },
+      "insights": {
+        "title": "Progress insights",
+        "description": "Track scope, velocity, and progress over time."
+      }
+    },
+    "tabs": {
+      "heading": "Ideate and specify what to build next",
+      "collaborativeDocs": "Collaborative documents",
+      "inlineComments": "Inline comments",
+      "textToIssue": "Text-to-issue commands"
+    },
+    "projectOverview": "Project Overview",
+    "properties": "Properties",
+    "inProgress": "In Progress",
+    "eng": "ENG",
+    "docsLinks": "Docs & links",
+    "exploration": "Exploration",
+    "userInterviews": "User interviews",
+    "milestones": "Milestones",
+    "designReview": "Design Review",
+    "internalAlpha": "Internal Alpha",
+    "ga": "GA",
+    "offTrack": "Off track",
+    "offTrackDesc": "Unexpected roadblocks forced us to take a different…",
+    "atRisk": "At risk",
+    "atRiskDesc": "Progress slowed down last week because…",
+    "onTrack": "On track",
+    "onTrackDesc": "We are ready to launch next Thursday",
+    "collaborateOn": "Collaborate on",
+    "ideas": "ideas",
+    "collaborateDesc": "Write down product ideas and work together on feature specs in realtime, multiplayer project",
+    "documents": "documents. Add",
+    "style": "style",
+    "structureWithRichText": "structure with rich-text formatting options.",
+    "collectFeedback": "Collect feedback",
+    "collectFeedbackDesc": "Discuss ideas directly in context and refine your project specifications",
+    "withInlineComments": "with inline comments.",
+    "soundsGood": "sounds like a good idea!",
+    "justNow": "just now",
+    "reply": "Reply...",
+    "convertToIssues": "Convert text to issues",
+    "convertToIssuesDesc": "Seamlessly move between ideation and execution."
+  },
+  "collaborate": {
+    "badge": "Workflows and integrations",
+    "heading": "Collaborate across tools and teams",
+    "description": "Expand the capabilities of the Linear system with a wide variety of integrations that keep everyone in your organization aligned and focused.",
+    "gitTitle": "Powerful git workflows",
+    "gitDescription": "Automate pull requests and commit workflows"
+  },
+  "foundation": {
+    "badge": "Under the hood",
+    "heading": "Built on strong foundations",
+    "description": "Linear is so simple to use, it's easy to overlook the wealth of complex technologies packed under the hood that keep Linear robust, safe, and blazing fast.",
+    "syncEngine": {
+      "title": "Linear Sync Engine",
+      "description": "Built with a high-performance architecture and an obsessive focus on speed."
+    },
+    "security": {
+      "title": "Enterprise-ready security",
+      "description": "Best-in-class security practices keep your work safe and secure at every layer."
+    },
+    "scale": {
+      "title": "Engineered for scale",
+      "description": "Built for teams of all sizes. From early-stage startups to global enterprises."
+    },
+    "features": {
+      "sso": "SSO, SAML, SCIM",
+      "soc2": "SOC 2 Compliant",
+      "multiRegion": "Multi-region support",
+      "adminControls": "Advanced admin controls"
+    }
+  },
+  "prefooter": {
+    "line1": "Plan the present.",
+    "line2": "Build the future.",
+    "getStarted": "Get Started",
+    "talkToSales": "Talk to sales"
+  },
+  "footer": {
+    "brand": "Linear",
+    "tagline": "- Designed Worldwide",
+    "sections": {
+      "features": {
+        "title": "Features",
+        "integrations": "Integrations",
+        "pricing": "Pricing",
+        "changelog": "Changelog",
+        "docs": "Docs",
+        "linearMethod": "Linear Method",
+        "download": "Download"
+      },
+      "company": {
+        "title": "Company",
+        "aboutUs": "About us",
+        "blog": "Blog",
+        "careers": "Careers",
+        "customers": "Customers",
+        "brand": "Brand"
+      },
+      "resources": {
+        "title": "Resources",
+        "startupProgram": "Startup Program",
+        "community": "Community",
+        "contact": "Contact",
+        "dpa": "DPA",
+        "privacyPolicy": "Privacy Policy",
+        "termsOfService": "Terms of service",
+        "reportVulnerability": "Report a vulnerability"
+      },
+      "developers": {
+        "title": "Developers",
+        "api": "API",
+        "status": "Status",
+        "github": "GitHub",
+        "readme": "README"
+      }
+    }
+  }
+}
